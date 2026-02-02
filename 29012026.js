@@ -22,3 +22,4 @@ function tesYa(satu){
 
 
 console.log(tesYa('102*3'));
+console.log('Hello world')
